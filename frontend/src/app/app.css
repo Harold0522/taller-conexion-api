@@ -1,0 +1,51 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(1100px, calc(100% - 32px));
+  min-height: 72px;
+  margin: 0 auto;
+}
+
+.brand,
+nav a {
+  color: #102033;
+  text-decoration: none;
+}
+
+.brand {
+  font-weight: 900;
+  font-size: 1.2rem;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav a {
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-weight: 800;
+}
+
+nav a.active,
+nav a:hover {
+  background: #dbeafe;
+}
+
+@media (max-width: 620px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 0;
+  }
+}

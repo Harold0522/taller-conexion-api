@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+frontend/node_modules/
+Login_flask/venv/
+
+# Archivos temporales de instalacion del CLI en la raiz
+/package.json
+/package-lock.json
+
+# Compilados y cache
+frontend/dist/
+__pycache__/
+*.pyc
+*.pyo
+.angular/
+
+# Archivos generados en pruebas locales
+*.log
+Login_flask/usermodule.db
+
+# Entorno local
+.env
+.venv/
+venv/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
